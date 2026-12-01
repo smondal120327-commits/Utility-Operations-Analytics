@@ -1,0 +1,251 @@
+EmployeeID,EmployeeName,Department,Email Id
+SM1001,Deepak Das,Customer Service,sm1001@smlgc.com
+SM1002,Rahul Yadav,Customer Service,sm1002@smlgc.com
+SM1003,Vikram Mishra,Sales Fulfillment,sm1003@smlgc.com
+SM1004,Deepak Banerjee,Sales Fulfillment,sm1004@smlgc.com
+SM1005,Karan Patel,Credit Collection,sm1005@smlgc.com
+SM1006,Varun Pandey,Billing,sm1006@smlgc.com
+SM1007,Sanjay Agarwal,Advocacy,sm1007@smlgc.com
+SM1008,Rajesh Chatterjee,Sales Fulfillment,sm1008@smlgc.com
+SM1009,Manoj Agarwal,Sales Fulfillment,sm1009@smlgc.com
+SM1010,Krishna Jain,Payment,sm1010@smlgc.com
+SM1011,Rahul Menon,Credit Collection,sm1011@smlgc.com
+SM1012,Aditya Kumar,Credit Collection,sm1012@smlgc.com
+SM1013,Aman Agarwal,Advocacy,sm1013@smlgc.com
+SM1014,Arjun Pandey,Customer Service,sm1014@smlgc.com
+SM1015,Suresh Singh,Advocacy,sm1015@smlgc.com
+SM1016,Deepak Menon,Advocacy,sm1016@smlgc.com
+SM1017,Manoj Sharma,Sales Fulfillment,sm1017@smlgc.com
+SM1018,Suresh Patel,Credit Collection,sm1018@smlgc.com
+SM1019,Vikram Mishra,Metering,sm1019@smlgc.com
+SM1020,Manoj Joshi,Credit Collection,sm1020@smlgc.com
+SM1021,Deepak Verma,Credit Collection,sm1021@smlgc.com
+SM1022,Vikram Roy,Billing,sm1022@smlgc.com
+SM1023,Rakesh Sharma,Metering,sm1023@smlgc.com
+SM1024,Rahul Verma,Payment,sm1024@smlgc.com
+SM1025,Rakesh Nair,Advocacy,sm1025@smlgc.com
+SM1026,Rahul Nair,Metering,sm1026@smlgc.com
+SM1027,Rohan Jain,Advocacy,sm1027@smlgc.com
+SM1028,Krishna Sharma,Metering,sm1028@smlgc.com
+SM1029,Akash Verma,Metering,sm1029@smlgc.com
+SM1030,Rahul Agarwal,Customer Service,sm1030@smlgc.com
+SM1031,Karan Ghosh,Sales Fulfillment,sm1031@smlgc.com
+SM1032,Aman Singh,Billing,sm1032@smlgc.com
+SM1033,Rajesh Jain,Payment,sm1033@smlgc.com
+SM1034,Akash Gupta,Billing,sm1034@smlgc.com
+SM1035,Rahul Verma,Billing,sm1035@smlgc.com
+SM1036,Sanjay Sharma,Credit Collection,sm1036@smlgc.com
+SM1037,Nikhil Pandey,Customer Service,sm1037@smlgc.com
+SM1038,Aditya Pandey,Metering,sm1038@smlgc.com
+SM1039,Rajesh Agarwal,Customer Service,sm1039@smlgc.com
+SM1040,Varun Jain,Sales Fulfillment,sm1040@smlgc.com
+SM1041,Aman Sharma,Metering,sm1041@smlgc.com
+SM1042,Akash Joshi,Advocacy,sm1042@smlgc.com
+SM1043,Vivaan Agarwal,Advocacy,sm1043@smlgc.com
+SM1044,Rahul Banerjee,Metering,sm1044@smlgc.com
+SM1045,Rakesh Patel,Billing,sm1045@smlgc.com
+SM1046,Suresh Patel,Sales Fulfillment,sm1046@smlgc.com
+SM1047,Sanjay Roy,Customer Service,sm1047@smlgc.com
+SM1048,Manoj Ghosh,Customer Service,sm1048@smlgc.com
+SM1049,Karan Patel,Payment,sm1049@smlgc.com
+SM1050,Arjun Singh,Metering,sm1050@smlgc.com
+SM1051,Vikram Das,Payment,sm1051@smlgc.com
+SM1052,Aditya Gupta,Sales Fulfillment,sm1052@smlgc.com
+SM1053,Nikhil Roy,Credit Collection,sm1053@smlgc.com
+SM1054,Rakesh Roy,Sales Fulfillment,sm1054@smlgc.com
+SM1055,Arjun Gupta,Metering,sm1055@smlgc.com
+SM1056,Rahul Yadav,Advocacy,sm1056@smlgc.com
+SM1057,Aditya Patel,Customer Service,sm1057@smlgc.com
+SM1058,Rohan Joshi,Credit Collection,sm1058@smlgc.com
+SM1059,Varun Kumar,Payment,sm1059@smlgc.com
+SM1060,Rahul Kumar,Advocacy,sm1060@smlgc.com
+SM1061,Rajesh Nair,Sales Fulfillment,sm1061@smlgc.com
+SM1062,Rajesh Gupta,Metering,sm1062@smlgc.com
+SM1063,Vikram Agarwal,Advocacy,sm1063@smlgc.com
+SM1064,Aditya Chatterjee,Customer Service,sm1064@smlgc.com
+SM1065,Akash Agarwal,Advocacy,sm1065@smlgc.com
+SM1066,Vivaan Reddy,Sales Fulfillment,sm1066@smlgc.com
+SM1067,Aarav Chatterjee,Advocacy,sm1067@smlgc.com
+SM1068,Varun Verma,Payment,sm1068@smlgc.com
+SM1069,Karan Das,Metering,sm1069@smlgc.com
+SM1070,Suresh Singh,Advocacy,sm1070@smlgc.com
+SM1071,Aarav Chatterjee,Customer Service,sm1071@smlgc.com
+SM1072,Vikram Ghosh,Credit Collection,sm1072@smlgc.com
+SM1073,Deepak Singh,Credit Collection,sm1073@smlgc.com
+SM1074,Rajesh Banerjee,Metering,sm1074@smlgc.com
+SM1075,Arjun Yadav,Credit Collection,sm1075@smlgc.com
+SM1076,Nikhil Joshi,Customer Service,sm1076@smlgc.com
+SM1077,Nikhil Pandey,Advocacy,sm1077@smlgc.com
+SM1078,Aarav Yadav,Advocacy,sm1078@smlgc.com
+SM1079,Varun Agarwal,Credit Collection,sm1079@smlgc.com
+SM1080,Manoj Menon,Billing,sm1080@smlgc.com
+SM1081,Karan Menon,Sales Fulfillment,sm1081@smlgc.com
+SM1082,Aman Sharma,Credit Collection,sm1082@smlgc.com
+SM1083,Sanjay Roy,Billing,sm1083@smlgc.com
+SM1084,Rahul Pandey,Credit Collection,sm1084@smlgc.com
+SM1085,Karan Nair,Sales Fulfillment,sm1085@smlgc.com
+SM1086,Varun Jain,Sales Fulfillment,sm1086@smlgc.com
+SM1087,Karan Reddy,Credit Collection,sm1087@smlgc.com
+SM1088,Suresh Yadav,Metering,sm1088@smlgc.com
+SM1089,Aman Jain,Sales Fulfillment,sm1089@smlgc.com
+SM1090,Deepak Yadav,Metering,sm1090@smlgc.com
+SM1091,Arjun Yadav,Advocacy,sm1091@smlgc.com
+SM1092,Nikhil Ghosh,Metering,sm1092@smlgc.com
+SM1093,Rajesh Nair,Sales Fulfillment,sm1093@smlgc.com
+SM1094,Rakesh Chatterjee,Advocacy,sm1094@smlgc.com
+SM1095,Karan Banerjee,Advocacy,sm1095@smlgc.com
+SM1096,Manoj Verma,Sales Fulfillment,sm1096@smlgc.com
+SM1097,Rajesh Joshi,Payment,sm1097@smlgc.com
+SM1098,Rakesh Verma,Metering,sm1098@smlgc.com
+SM1099,Rajesh Chatterjee,Customer Service,sm1099@smlgc.com
+SM1100,Suresh Banerjee,Advocacy,sm1100@smlgc.com
+SM1101,Aditya Joshi,Advocacy,sm1101@smlgc.com
+SM1102,Suresh Mishra,Advocacy,sm1102@smlgc.com
+SM1103,Rahul Pandey,Advocacy,sm1103@smlgc.com
+SM1104,Deepak Reddy,Sales Fulfillment,sm1104@smlgc.com
+SM1105,Rajesh Reddy,Sales Fulfillment,sm1105@smlgc.com
+SM1106,Aditya Chatterjee,Billing,sm1106@smlgc.com
+SM1107,Nikhil Verma,Credit Collection,sm1107@smlgc.com
+SM1108,Aarav Joshi,Payment,sm1108@smlgc.com
+SM1109,Karan Verma,Payment,sm1109@smlgc.com
+SM1110,Suresh Yadav,Billing,sm1110@smlgc.com
+SM1111,Rahul Menon,Payment,sm1111@smlgc.com
+SM1112,Nikhil Singh,Customer Service,sm1112@smlgc.com
+SM1113,Arjun Joshi,Payment,sm1113@smlgc.com
+SM1114,Vivaan Nair,Payment,sm1114@smlgc.com
+SM1115,Manoj Jain,Advocacy,sm1115@smlgc.com
+SM1116,Rajesh Ghosh,Metering,sm1116@smlgc.com
+SM1117,Vivaan Nair,Payment,sm1117@smlgc.com
+SM1118,Deepak Roy,Sales Fulfillment,sm1118@smlgc.com
+SM1119,Ankit Reddy,Sales Fulfillment,sm1119@smlgc.com
+SM1120,Varun Reddy,Metering,sm1120@smlgc.com
+SM1121,Varun Roy,Billing,sm1121@smlgc.com
+SM1122,Varun Gupta,Customer Service,sm1122@smlgc.com
+SM1123,Vikram Yadav,Metering,sm1123@smlgc.com
+SM1124,Ankit Verma,Payment,sm1124@smlgc.com
+SM1125,Vivaan Banerjee,Metering,sm1125@smlgc.com
+SM1126,Rohan Ghosh,Payment,sm1126@smlgc.com
+SM1127,Sanjay Joshi,Payment,sm1127@smlgc.com
+SM1128,Varun Nair,Billing,sm1128@smlgc.com
+SM1129,Deepak Jain,Credit Collection,sm1129@smlgc.com
+SM1130,Varun Chatterjee,Sales Fulfillment,sm1130@smlgc.com
+SM1131,Akash Joshi,Billing,sm1131@smlgc.com
+SM1132,Manoj Pandey,Sales Fulfillment,sm1132@smlgc.com
+SM1133,Varun Ghosh,Payment,sm1133@smlgc.com
+SM1134,Rakesh Chatterjee,Customer Service,sm1134@smlgc.com
+SM1135,Akash Reddy,Customer Service,sm1135@smlgc.com
+SM1136,Manoj Ghosh,Advocacy,sm1136@smlgc.com
+SM1137,Nikhil Pandey,Customer Service,sm1137@smlgc.com
+SM1138,Karan Singh,Advocacy,sm1138@smlgc.com
+SM1139,Rohan Das,Customer Service,sm1139@smlgc.com
+SM1140,Suresh Gupta,Payment,sm1140@smlgc.com
+SM1141,Nikhil Chatterjee,Payment,sm1141@smlgc.com
+SM1142,Rajesh Banerjee,Advocacy,sm1142@smlgc.com
+SM1143,Rakesh Verma,Advocacy,sm1143@smlgc.com
+SM1144,Aman Sharma,Sales Fulfillment,sm1144@smlgc.com
+SM1145,Deepak Nair,Customer Service,sm1145@smlgc.com
+SM1146,Varun Reddy,Metering,sm1146@smlgc.com
+SM1147,Aman Pandey,Advocacy,sm1147@smlgc.com
+SM1148,Aditya Kumar,Billing,sm1148@smlgc.com
+SM1149,Manoj Verma,Payment,sm1149@smlgc.com
+SM1150,Varun Ghosh,Credit Collection,sm1150@smlgc.com
+SM1151,Rahul Banerjee,Advocacy,sm1151@smlgc.com
+SM1152,Sanjay Reddy,Customer Service,sm1152@smlgc.com
+SM1153,Manoj Reddy,Billing,sm1153@smlgc.com
+SM1154,Rohan Das,Sales Fulfillment,sm1154@smlgc.com
+SM1155,Rakesh Das,Credit Collection,sm1155@smlgc.com
+SM1156,Aman Banerjee,Customer Service,sm1156@smlgc.com
+SM1157,Deepak Reddy,Advocacy,sm1157@smlgc.com
+SM1158,Aditya Agarwal,Payment,sm1158@smlgc.com
+SM1159,Aman Jain,Credit Collection,sm1159@smlgc.com
+SM1160,Ankit Chatterjee,Customer Service,sm1160@smlgc.com
+SM1161,Arjun Sharma,Sales Fulfillment,sm1161@smlgc.com
+SM1162,Varun Singh,Payment,sm1162@smlgc.com
+SM1163,Aman Mishra,Credit Collection,sm1163@smlgc.com
+SM1164,Karan Patel,Customer Service,sm1164@smlgc.com
+SM1165,Sanjay Singh,Billing,sm1165@smlgc.com
+SM1166,Rakesh Joshi,Advocacy,sm1166@smlgc.com
+SM1167,Ankit Ghosh,Sales Fulfillment,sm1167@smlgc.com
+SM1168,Arjun Singh,Customer Service,sm1168@smlgc.com
+SM1169,Varun Jain,Billing,sm1169@smlgc.com
+SM1170,Rahul Gupta,Advocacy,sm1170@smlgc.com
+SM1171,Manoj Das,Advocacy,sm1171@smlgc.com
+SM1172,Krishna Reddy,Customer Service,sm1172@smlgc.com
+SM1173,Manoj Kumar,Sales Fulfillment,sm1173@smlgc.com
+SM1174,Sanjay Kumar,Sales Fulfillment,sm1174@smlgc.com
+SM1175,Manoj Chatterjee,Advocacy,sm1175@smlgc.com
+SM1176,Varun Jain,Metering,sm1176@smlgc.com
+SM1177,Vikram Chatterjee,Payment,sm1177@smlgc.com
+SM1178,Akash Yadav,Metering,sm1178@smlgc.com
+SM1179,Manoj Ghosh,Customer Service,sm1179@smlgc.com
+SM1180,Ankit Menon,Payment,sm1180@smlgc.com
+SM1181,Akash Sharma,Credit Collection,sm1181@smlgc.com
+SM1182,Rakesh Ghosh,Sales Fulfillment,sm1182@smlgc.com
+SM1183,Rahul Verma,Credit Collection,sm1183@smlgc.com
+SM1184,Vikram Menon,Customer Service,sm1184@smlgc.com
+SM1185,Karan Reddy,Credit Collection,sm1185@smlgc.com
+SM1186,Deepak Joshi,Sales Fulfillment,sm1186@smlgc.com
+SM1187,Vivaan Gupta,Sales Fulfillment,sm1187@smlgc.com
+SM1188,Vikram Banerjee,Advocacy,sm1188@smlgc.com
+SM1189,Suresh Mishra,Metering,sm1189@smlgc.com
+SM1190,Krishna Nair,Payment,sm1190@smlgc.com
+SM1191,Suresh Menon,Sales Fulfillment,sm1191@smlgc.com
+SM1192,Aditya Chatterjee,Customer Service,sm1192@smlgc.com
+SM1193,Rajesh Reddy,Payment,sm1193@smlgc.com
+SM1194,Krishna Roy,Billing,sm1194@smlgc.com
+SM1195,Vivaan Pandey,Payment,sm1195@smlgc.com
+SM1196,Varun Roy,Credit Collection,sm1196@smlgc.com
+SM1197,Akash Chatterjee,Metering,sm1197@smlgc.com
+SM1198,Manoj Reddy,Payment,sm1198@smlgc.com
+SM1199,Rajesh Das,Advocacy,sm1199@smlgc.com
+SM1200,Aman Agarwal,Sales Fulfillment,sm1200@smlgc.com
+SM1201,Rakesh Mishra,Sales Fulfillment,sm1201@smlgc.com
+SM1202,Deepak Ghosh,Metering,sm1202@smlgc.com
+SM1203,Ankit Patel,Metering,sm1203@smlgc.com
+SM1204,Rohan Verma,Billing,sm1204@smlgc.com
+SM1205,Aditya Joshi,Metering,sm1205@smlgc.com
+SM1206,Varun Agarwal,Metering,sm1206@smlgc.com
+SM1207,Varun Banerjee,Credit Collection,sm1207@smlgc.com
+SM1208,Aarav Patel,Advocacy,sm1208@smlgc.com
+SM1209,Aarav Singh,Customer Service,sm1209@smlgc.com
+SM1210,Akash Mishra,Billing,sm1210@smlgc.com
+SM1211,Rohan Mishra,Credit Collection,sm1211@smlgc.com
+SM1212,Ankit Chatterjee,Metering,sm1212@smlgc.com
+SM1213,Ankit Kumar,Billing,sm1213@smlgc.com
+SM1214,Aditya Pandey,Customer Service,sm1214@smlgc.com
+SM1215,Varun Sharma,Sales Fulfillment,sm1215@smlgc.com
+SM1216,Rajesh Chatterjee,Advocacy,sm1216@smlgc.com
+SM1217,Akash Kumar,Metering,sm1217@smlgc.com
+SM1218,Rohan Roy,Payment,sm1218@smlgc.com
+SM1219,Vikram Ghosh,Credit Collection,sm1219@smlgc.com
+SM1220,Karan Ghosh,Payment,sm1220@smlgc.com
+SM1221,Vikram Joshi,Payment,sm1221@smlgc.com
+SM1222,Rohan Patel,Customer Service,sm1222@smlgc.com
+SM1223,Ankit Ghosh,Customer Service,sm1223@smlgc.com
+SM1224,Karan Menon,Advocacy,sm1224@smlgc.com
+SM1225,Aman Singh,Advocacy,sm1225@smlgc.com
+SM1226,Suresh Jain,Metering,sm1226@smlgc.com
+SM1227,Aman Patel,Billing,sm1227@smlgc.com
+SM1228,Akash Mishra,Billing,sm1228@smlgc.com
+SM1229,Vivaan Kumar,Credit Collection,sm1229@smlgc.com
+SM1230,Deepak Jain,Metering,sm1230@smlgc.com
+SM1231,Rahul Yadav,Payment,sm1231@smlgc.com
+SM1232,Varun Kumar,Metering,sm1232@smlgc.com
+SM1233,Rahul Pandey,Sales Fulfillment,sm1233@smlgc.com
+SM1234,Vivaan Patel,Sales Fulfillment,sm1234@smlgc.com
+SM1235,Ankit Kumar,Sales Fulfillment,sm1235@smlgc.com
+SM1236,Akash Pandey,Billing,sm1236@smlgc.com
+SM1237,Arjun Sharma,Metering,sm1237@smlgc.com
+SM1238,Aditya Patel,Sales Fulfillment,sm1238@smlgc.com
+SM1239,Arjun Banerjee,Customer Service,sm1239@smlgc.com
+SM1240,Suresh Menon,Advocacy,sm1240@smlgc.com
+SM1241,Arjun Roy,Billing,sm1241@smlgc.com
+SM1242,Rohan Menon,Customer Service,sm1242@smlgc.com
+SM1243,Krishna Mishra,Billing,sm1243@smlgc.com
+SM1244,Sanjay Sharma,Sales Fulfillment,sm1244@smlgc.com
+SM1245,Rahul Mishra,Advocacy,sm1245@smlgc.com
+SM1246,Rajesh Roy,Billing,sm1246@smlgc.com
+SM1247,Deepak Singh,Credit Collection,sm1247@smlgc.com
+SM1248,Karan Banerjee,Payment,sm1248@smlgc.com
+SM1249,Vivaan Yadav,Sales Fulfillment,sm1249@smlgc.com
+SM1250,Aarav Verma,Sales Fulfillment,sm1250@smlgc.com

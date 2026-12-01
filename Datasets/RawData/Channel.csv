@@ -1,0 +1,80 @@
+ChannelId ,Name,Category
+ED01,Behala,Office
+ED02,Garia,Office
+ED03,Baruipur,Office
+ED04,Diamond Harbour,Office
+ED05,Bidhannagar-I,Office
+ED06,Bidhannagar-II,Office
+ED07,Barrackpore,Office
+ED08,Naihati,Office
+ED09,Barasat,Office
+ED10,Basirhat,Office
+ED11,Habra,Office
+ED12,Howra-I,Office
+ED13,Howrah-II,Office
+ED14,Serampore,Office
+ED15,Chandannagar,Office
+ED16,Tarakeswar,Office
+ED17,Arambag,Office
+ED18,Uluberia,Office
+ED19,Singur,Office
+ED20,Mogra,Office
+ED21,Burdwan,Office
+ED22,Memari,Office
+ED23,Durgapur,Office
+ED24,Asansol,Office
+ED25,Katwa,Office
+ED26,Kalna,Office
+ED27,Suri,Office
+ED28,Rampurhat,Office
+ED29,Kharagpur,Office
+ED30,Ghatal,Office
+ED31,Tamluk,Office
+ED32,Midnapore,Office
+ED33,Contai,Office
+ED34,Memari,Office
+ED35,Bankura,Office
+ED36,Bishnupur,Office
+ED37,Purulia,Office
+ED38,Kalyani,Office
+ED39,Krishnagar,Office
+ED40,Tehatta,Office
+ED41,Berhampore-I,Office
+ED42,Berhampore-II,Office
+ED43,South Malda,Office
+ED44,Uttar Dinajpur,Office
+ED45,Dakshin Dinajpur,Office
+ED46,Jalpaiguri,Office
+ED47,Alipurduar ,Office
+ED48,Coochbehar,Office
+ED49,Siliguri Town,Office
+ED50,Siliguri Subarban,Office
+ED51,Kurseong,Office
+ED52,Darjeeling Gen,Office
+ED53,Kankdwip,Office
+ED54,Canning,Office
+ED55,Bongaon,Office
+ED56,Bolpur,Office
+ED57,Belda,Office
+ED58,Jhargram,Office
+ED59,Haldia,Office
+ED60,Khatra,Office
+ED61,Raghunathpur,Office
+ED62,Raghunathganj,Office
+ED63,Jiagang,Office
+ED64,Kandi,Office
+ED65,North Malda,Office
+ED66,Kalimpong,Office
+ED67,Mal,Office
+ED68,Mathabhanga,Office
+ED69,Raiganj,Office
+ED70,Islampur,Office
+ON001,Webchat,Online
+ON002,Website,Online
+ON003,CallCenter,Call Centre
+SMTP01,Connetnow ,TPA
+SMTP02,FastConnect,TPA
+SMTP03,MyConnect,TPA
+SMTP04,DirectConnect,TPA
+SMTP05,OnTheMove,TPA
+SMTP06,EnergyFast,TPA
