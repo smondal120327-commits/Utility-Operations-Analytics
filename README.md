@@ -141,6 +141,91 @@ This project is intended for educational and professional portfolio demonstratio
 
 This project demonstrates practical capabilities in data preparation, data modelling, DAX development, Python automation, business analysis, interactive dashboard design and end-to-end Power BI solution development.
 
+## Installation and Data Refresh Guide
+
+### Prerequisites
+
+- Microsoft Power BI Desktop
+- Windows operating system
+- All 12 CSV files included in the repository
+
+### 1. Download the Project
+
+1. Click the **Code** button on the GitHub repository.
+2. Select **Download ZIP**.
+3. Extract the ZIP file to a preferred local directory.
+4. Open `Dashboard/Utility_Operations_Model_Analysis.pbix` using Power BI Desktop.
+
+The report contains imported data, allowing users to explore all six dashboard pages without performing an initial refresh.
+
+### 2. Configure the Data Source
+
+The project uses a centralized Power Query parameter named `pDataFolderPath` to manage all external CSV data sources.
+
+1. Locate the extracted `Datasets/RawData` folder.
+2. Copy its complete local folder path.
+3. In Power BI Desktop, navigate to **Home → Transform data → Edit parameters**.
+4. Update the `pDataFolderPath` parameter with the copied folder path.
+
+Example:
+
+```text
+C:\PowerBI\Utility-Operations-Analytics\Datasets\RawData
+```
+
+Do not include a trailing backslash or modify the original CSV filenames.
+
+### 3. Refresh the Dashboard
+
+1. Click **OK** after updating the parameter.
+2. Apply pending changes if prompted.
+3. Navigate to **Home → Refresh**.
+4. Wait until the data refresh is complete.
+5. Verify that all dashboard pages display data correctly.
+
+No individual Power Query source formulas, DAX measures or model relationships need to be modified when relocating the supplied dataset.
+
+### Data Source Architecture
+
+| Component | Details |
+|---|---|
+| Storage Mode | Import |
+| External Data Format | CSV |
+| Unique CSV Source Files | 12 |
+| Parameterized CSV Queries | 13 |
+| Central Path Parameter | pDataFolderPath |
+| Total Power Query Queries | 20 |
+| Dashboard Pages | 6 |
+
+### Refresh Portability and Validation
+
+The project was tested by relocating all 12 CSV files to an alternative local directory and updating only the central folder parameter.
+
+Validation included:
+
+- Successful full data refresh from the alternative directory.
+- Verification of all 12 external CSV source paths.
+- Validation of all six dashboard pages.
+- Preservation of existing business KPIs and DAX calculations.
+- Verification of slicers, visual interactions and page navigation.
+- Successful restoration of the original dataset location.
+
+All 64 detailed post-refresh dashboard validation checks passed.
+
+**Testing scope:** Dataset relocation was successfully tested on the same Windows computer. Cross-computer compatibility has not been independently verified.
+
+### Troubleshooting
+
+| Issue | Recommended Solution |
+|---|---|
+| File not found | Verify the folder path in pDataFolderPath. |
+| Missing CSV file | Confirm that all 12 CSV files are present in the RawData folder. |
+| Incorrect folder location | Ensure the parameter points directly to the folder containing the CSV files. |
+| Data source permission error | Review the permissions in Power BI Data source settings. |
+| Refresh failure | Verify the parameter value, original filenames and folder accessibility. |
+
+The complaint employee allocation is included as a preprocessed CSV dataset. Running the original Python allocation script is not required to refresh or explore the dashboard.
+
 ## Author
 
 **Soumen Mondal**
